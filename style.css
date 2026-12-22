@@ -1,0 +1,38 @@
+body {
+    background-color: aquamarine;
+}
+
+h1 {
+    color: pink;
+}
+
+p{
+    color: rgb(238, 12, 132);
+}
+
+body {
+    background-color: rgb(255, 215, 242);
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.btn-class {
+    background-color:cornsilk;
+    color:hotpink;
+    font-size: 26px;
+    border-radius: 6px;
+    cursor: pointer;
+    align-items: center;
+}
+
+h1 {
+    color:aquamarine;
+    font-size: 32px;
+}
+
+p{
+    color:rgb(238, 12, 132);
+    font-size: 26px;
+}
